@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.1.8",
+  "versionCode": 11,
+  "versionName": "1.1.9",
   "downloadUrl": "https://github.com/yoni009/Momentum-releases/releases/latest/download/Momentum-release.apk",
-  "sha256": "b711a2fb0224f6e4d8235509bce7904bb7d1f6120975df95f277b541ffcb3904",
+  "sha256": "7d1212a572e793233d06a7e36ad2b9d7cb0c2bc51f11775381da60b12a2d9423",
   "minSupportedVersionCode": 1,
   "releaseNotes": "Bug fixes, performance improvements, and feature updates."
 }
